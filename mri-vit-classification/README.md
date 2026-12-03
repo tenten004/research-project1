@@ -1,5 +1,7 @@
 # MRI ViT Classification
 
+[2026-12-03 研究結果：1,146人のMRIと健診を連結し、Grade 1の見逃しをCNN・ViTで比較](reports/matched_mri_checkup_results_20261203.md)
+
 この README は、上から順に実行すれば
 「FL/T1/T2 ごとの grade 判別 (0-4)」まで完了する構成です。
 
